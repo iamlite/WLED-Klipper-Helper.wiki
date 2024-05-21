@@ -30,6 +30,7 @@ First, open your web browser and navigate to the IP address of your WLED device.
   <img src="assets/w4.png" alt="Set name, preset number and hit save" style="width:50%; margin:20px;">
 </p>
 
-## Conclusion
+## All done!</p>
 
-That's it! Now you can call on this preset with your printer.
+That's it! Now you can attach this preset to an event in the helper script.
+
