@@ -8,28 +8,28 @@ First, open your web browser and navigate to the IP address of your WLED device.
 
 ## Step 2: Choose Your Colors
 
-<p align="center">
-  <img src="assets/w1.png" alt="Choose Your Colors" style="width:25">
-</p>
+<div align="center">
+  <img src="assets/w1.png" alt="Choose Your Colors" style="width:25%;">
+</div>
 
 ## Step 3: Choose Your Effect
 
-<p align="center">
-  <img src="assets/w2.png" alt="Choose Your Effect" style="width:25">
-</p>
+<div align="center">
+  <img src="assets/w2.png" alt="Choose Your Effect" style="width:25%;">
+</div>
 
 ## Step 4: Create Preset
 
-<p align="center">
-  <img src="assets/w3.png" alt="Create Preset" style="width:25%">
-</p>
+<div align="center">
+  <img src="assets/w3.png" alt="Create Preset" style="width:25%;">
+</div>
 
 ## Step 5: Set name, preset number and hit save
 
-<p align="center">
-  <img src="assets/w4.png" alt="Set name, preset number and hit save" style="width:25%">
-</p>
+<div align="center">
+  <img src="assets/w4.png" alt="Set name, preset number and hit save" style="width:25%;">
+</div>
 
-## All done!</p>
+## All done
 
 That's it! Now you can attach this preset to an event in the helper script.
