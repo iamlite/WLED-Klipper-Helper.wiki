@@ -1,3 +1,3 @@
-Welcome to the WLED-Klipper-Helper wiki!
+# Welcome to the WLED-Klipper-Helper wiki
 
-coming soon
+- 1
